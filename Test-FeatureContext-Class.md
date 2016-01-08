@@ -4,14 +4,6 @@ use Behat\Behat\Context\SnippetAcceptingContext;
 use MageTest\MagentoExtension\Context\MagentoContext;
 use Magefix\Fixtures\Registry as FixturesRegistry;
 use Magefix\Fixture\Factory\Builder as FixtureBuilder;
-use Data\Providers\SimpleProduct;
-use Data\Providers\ConfigurableProduct;
-use Data\Providers\BundleProduct;
-use Data\Providers\Customer;
-use Data\Providers\Category;
-use Data\Providers\SalesOrderGuest;
-use Data\Providers\SalesOrderRegister;
-use Data\Providers\SalesOrderCustomer;
 
 /**
  * Default features context.
@@ -119,9 +111,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildProductFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::SIMPLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), new SimpleProduct(),
-            'simple-product.yml',
-            '@AfterFeature'
+            FixtureBuilder::SIMPLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), 'simple-product.yml', '@AfterFeature'
         );
     }
 
@@ -132,8 +122,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildProductWithMediaFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::SIMPLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), new SimpleProduct(),
-            'simple-product-with-media.yml',
+            FixtureBuilder::SIMPLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), 'simple-product-with-media.yml',
             '@AfterScenario'
         );
     }
@@ -158,9 +147,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildCustomerFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::CUSTOMER_FIXTURE_TYPE, new FixturesLocator(), new Customer(),
-            'customer.yml',
-            '@AfterFeature'
+            FixtureBuilder::CUSTOMER_FIXTURE_TYPE, new FixturesLocator(), 'customer.yml', '@AfterFeature'
         );
     }
 
@@ -171,9 +158,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildCustomerWithAddressFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::CUSTOMER_FIXTURE_TYPE, new FixturesLocator(), new Customer(),
-            'customer-with-address.yml',
-            '@AfterFeature'
+            FixtureBuilder::CUSTOMER_FIXTURE_TYPE, new FixturesLocator(), 'customer-with-address.yml', '@AfterFeature'
         );
     }
 
@@ -184,9 +169,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildCategoryFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::CATEGORY_FIXTURE_TYPE, new FixturesLocator(), new Category(),
-            'category.yml',
-            '@AfterFeature'
+            FixtureBuilder::CATEGORY_FIXTURE_TYPE, new FixturesLocator(), 'category.yml', '@AfterFeature'
         );
     }
 
@@ -197,8 +180,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildConfigurableProductFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::CONFIGURABLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), new ConfigurableProduct(),
-            'configurable-product.yml',
+            FixtureBuilder::CONFIGURABLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), 'configurable-product.yml',
             '@AfterFeature'
         );
     }
@@ -210,9 +192,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildBundleProductFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::BUNDLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), new BundleProduct(),
-            'bundle-product.yml',
-            '@AfterFeature'
+            FixtureBuilder::BUNDLE_PRODUCT_FIXTURE_TYPE, new FixturesLocator(), 'bundle-product.yml', '@AfterFeature'
         );
     }
 
@@ -223,9 +203,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildGuestSalesOrderFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), new SalesOrderGuest(),
-            'sales-order-guest.yml',
-            '@AfterFeature'
+            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), 'sales-order-guest.yml', '@AfterFeature'
         );
     }
 
@@ -236,8 +214,7 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildRegisterSalesOrderFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), new SalesOrderRegister(),
-            'sales-order-register.yml',
+            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), 'sales-order-register.yml',
             '@BeforeScenario'
         );
     }
@@ -249,9 +226,8 @@ class FeatureContext extends MagentoContext implements SnippetAcceptingContext
     protected function _buildCustomerSalesOrderFixture()
     {
         FixtureBuilder::build(
-            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), new SalesOrderCustomer(),
-            'sales-order-customer.yml',
-            '@AfterSuite'
+            FixtureBuilder::SALES_ORDER_FIXTURE_TYPE, new FixturesLocator(), 'sales-order-customer.yml', '@AfterSuite'
         );
     }
+}
 ```
