@@ -3,7 +3,7 @@
 * ~~**MGFX-01** Complete SalesOrder fixture. Implement register and customer checkout method~~
 * ~~**MGFX-02** Add more hooks~~
 * ~~**MGFX-03** Add more fixture types (e.g. SOAP/REST user)~~
-* **MGFX-04** Create grouped product fixture
+* ~~**MGFX-04** Create grouped product fixture~~
 * **MGFX-05** Create virtual product fixture
 * **MGFX-06** Create downloadable product fixture
 * **MGFX-07** Virtual order fixture
