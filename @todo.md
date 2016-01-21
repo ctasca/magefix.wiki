@@ -7,3 +7,4 @@
 * **MGFX-05** Create virtual product fixture
 * **MGFX-06** Create downloadable product fixture
 * **MGFX-07** Virtual order fixture
+* **MGFX-08** Add Oauth User fixture
