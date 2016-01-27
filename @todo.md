@@ -8,3 +8,4 @@
 * **MGFX-06** Create downloadable product fixture
 * **MGFX-07** Virtual order fixture
 * ~~**MGFX-08** Add Oauth Consumer fixture~~
+* **MGFX-09** Add Role for Admin user
