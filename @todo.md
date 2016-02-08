@@ -9,4 +9,4 @@
 * **MGFX-07** Virtual order fixture
 * ~~**MGFX-08** Add Oauth Consumer fixture~~
 * ~~**MGFX-09** Add Role for Admin user~~
-* ~~ **MGFX-10** Add switchScope operation to Magento Store Scope util class~~
+* ~~**MGFX-10** Add switchScope operation to Magento Store Scope util class~~
