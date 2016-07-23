@@ -11,5 +11,6 @@
 * ~~**MGFX-09** Add Role for Admin user~~
 * ~~**MGFX-10** Add switchScope operation to Magento Store Scope util class~~
 * ~~**MGFX-11** Add traits~~
-* **MGFX-12** Add Pages/Elements
-* **MGFX-13** Add ParametedElement
+* ~~**MGFX-12** Add Pages/Elements~~
+* ~~**MGFX-13** Add ParametedElement~~
+* **MGFX-13** Create Adapters
