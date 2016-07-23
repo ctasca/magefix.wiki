@@ -13,4 +13,4 @@
 * ~~**MGFX-11** Add traits~~
 * ~~**MGFX-12** Add Pages/Elements~~
 * ~~**MGFX-13** Add ParametedElement~~
-* **MGFX-13** Create Adapters
+* **MGFX-14** Create Adapters
