@@ -14,3 +14,4 @@
 * ~~**MGFX-12** Add Pages/Elements~~
 * ~~**MGFX-13** Add ParametedElement~~
 * **MGFX-14** Create Adapters
+* **MGFX-15** Add More Pages/Elements
